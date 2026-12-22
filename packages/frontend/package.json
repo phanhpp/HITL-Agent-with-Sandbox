@@ -16,7 +16,7 @@
     "@langchain/langgraph-sdk": "^1.9.24",
     "@langchain/react": "^1.0.35",
     "@pierre/diffs": "^1.2.3",
-    "katex": "^0.17",
+    "katex": "^0.18",
     "langchain": "^1.5.10",
     "lucide-react": "^1.16.0",
     "react": "^19",
