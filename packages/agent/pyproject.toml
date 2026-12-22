@@ -38,7 +38,7 @@ test = [
 # with "so it cannot be deployed". `agents/` and `tools/` each got an __init__.py so
 # setuptools can find them; `from tools.email import ...` keeps working either way.
 [build-system]
-requires = ["setuptools>=61"]
+requires = ["setuptools>=84.1.0"]
 build-backend = "setuptools.build_meta"
 
 [tool.setuptools]
